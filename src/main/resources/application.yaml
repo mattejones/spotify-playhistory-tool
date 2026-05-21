@@ -1,0 +1,31 @@
+micronaut:
+  application:
+    name: spotify-playhistory-tool
+  security:
+    enabled: false
+  server:
+    host: 127.0.0.1
+    port: 8080
+
+spotify:
+  client:
+    id: ${SPOTIFY_CLIENT_ID}
+    secret: ${SPOTIFY_CLIENT_SECRET}
+  redirect:
+    uri: ${SPOTIFY_REDIRECT_URI:`http://127.0.0.1:8080/api/callback`}
+  collector:
+    overlap-minutes: 15
+
+datasources:
+  default:
+    url: ${SQLITE_URL:`jdbc:sqlite:history.db`}
+    driverClassName: org.sqlite.JDBC
+
+jpa:
+  default:
+    enabled: true
+
+logger:
+  levels:
+    root: WARN
+    xyz.mej.apps: INFO

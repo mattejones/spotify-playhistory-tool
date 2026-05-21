@@ -1,0 +1,36 @@
+# Build artifacts
+target/
+out/
+build/
+dependency-reduced-pom.xml
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# Secrets / environment
+.env
+*.env
+.env.*
+
+# IDE
+.idea/
+.project
+.settings/
+.classpath
+.factorypath
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Micronaut
+.micronaut/

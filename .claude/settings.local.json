@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw compile *)",
+      "WebFetch(domain:developer.spotify.com)",
+      "Bash(./mvnw package *)",
+      "Bash(jar tf *)",
+      "Bash(./mvnw dependency:tree)",
+      "Bash(unzip -p target/spotify-playhistory-tool-0.1.jar META-INF/MANIFEST.MF)",
+      "Read(//c/Users/narki/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.4.1/**)",
+      "Bash(./mvnw dependency:tree -Dincludes=org.apache.httpcomponents.core5:httpcore5)",
+      "Bash(grep -v \"^\\\\[INFO\\\\] $\")",
+      "Bash(grep -v \"^$\")",
+      "Bash(xargs grep -l \"httpcore5\")",
+      "Bash(xargs grep -l \"httpclient5\")"
+    ]
+  }
+}
